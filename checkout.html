@@ -397,7 +397,7 @@
             }
         
     </style>
-</head>
+<script src="/js/cookie-consent.js" defer></script><script src="/js/search.js" defer></script><script src="/js/nav-dropdown.js" defer></script></head>
 <body>
     <header style="background:#0A1A2F;color:#fff;padding:14px 0;box-shadow:0 2px 4px rgba(0,0,0,0.12);"><div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;"><a href="/" style="font-size:23px;font-weight:800;color:#fff;text-decoration:none;line-height:1.2;">Performance<span style="color:#63b3ed;">Supply</span>Depot</a><div style="display:flex;gap:20px;flex-wrap:wrap;align-items:center;font-size:14px;"><a href="tel:888-881-6834" class="patriotic-phone" style="text-decoration:none;font-weight:700;">📞 (888) 881-6834</a><a href="tel:415-571-9724" style="color:#bee3f8;text-decoration:none;font-weight:500;">📞 (415) 571-9724</a><a href="mailto:info@psdepot.com" style="color:#bee3f8;text-decoration:none;font-weight:500;">✉️ info@psdepot.com</a><a href="/checkout.html" style="background:#c53030;color:#fff;padding:8px 16px;border-radius:20px;font-weight:600;text-decoration:none;line-height:1;">🛒 Cart (<span id="cart-count">0</span>)</a></div></div></header>
 
@@ -502,7 +502,7 @@
                         <span id="tax">$0.00</span>
                     </div>
                     <div class="summary-row">
-                        <span>Shipping ($15.56/item)</span>
+                        <span>Shipping ($17.72/item)</span>
                         <span id="shipping">$0.00</span>
                     </div>
                     <div class="summary-row total">
@@ -524,7 +524,7 @@
     <script>
         // Cart Management
         const TAX_RATE = 0.0825;
-        const SHIPPING_PER_ITEM = 15.56;
+        const SHIPPING_PER_ITEM = 17.72;
 
         function getCart() {
             return JSON.parse(localStorage.getItem('psdepot_cart') || '[]');
@@ -570,6 +570,12 @@
             const cartItems = document.getElementById('cart-items');
             const cartSummary = document.getElementById('cart-summary');
             const emptyCart = document.getElementById('empty-cart');
+
+            // Update header cart badge
+            const badge = document.getElementById('cart-count');
+            if (badge) {
+                badge.textContent = cart.reduce((sum, i) => sum + (i.quantity || 1), 0);
+            }
 
             if (cart.length === 0) {
                 cartItems.innerHTML = '';
@@ -624,25 +630,38 @@
             return { subtotal, tax, shipping, total };
         }
 
-        // Stripe Integration
-        const stripe = Stripe('pk_live_51PJRYHJ5gaWR1O3EOTLRzEZ7NxK2pDIeoLxaZDwFu7xnPgRSZfMkI6Dc6UivWzgS6ZC4EonbeY2gD1gEoceTZNKx00zs00oHeB');
-        const elements = stripe.elements();
-        const cardElement = elements.create('card', {
-            style: {
-                base: {
-                    fontSize: '16px',
-                    color: '#2d3748',
-                    '::placeholder': { color: '#a0aec0' }
-                },
-                invalid: { color: '#c53030' }
-            }
-        });
+        // Render cart FIRST, before any Stripe/third-party code runs, so the cart
+        // always displays correctly even if Stripe.js fails to load or throws.
+        renderCart();
 
-        cardElement.mount('#card-element');
-        cardElement.on('change', (event) => {
-            const errorElement = document.getElementById('card-errors');
-            errorElement.textContent = event.error ? event.error.message : '';
-        });
+        // Stripe Integration (guarded so the cart still renders if js.stripe.com is blocked/unavailable)
+        let stripe = null, elements = null, cardElement = null;
+        if (typeof Stripe !== 'undefined') {
+            stripe = Stripe('pk_live_51PJRYHJ5gaWR1O3EOTLRzEZ7NxK2pDIeoLxaZDwFu7xnPgRSZfMkI6Dc6UivWzgS6ZC4EonbeY2gD1gEoceTZNKx00zs00oHeB');
+            elements = stripe.elements();
+            cardElement = elements.create('card', {
+                style: {
+                    base: {
+                        fontSize: '16px',
+                        color: '#2d3748',
+                        '::placeholder': { color: '#a0aec0' }
+                    },
+                    invalid: { color: '#c53030' }
+                }
+            });
+
+            cardElement.mount('#card-element');
+            cardElement.on('change', (event) => {
+                const errorElement = document.getElementById('card-errors');
+                errorElement.textContent = event.error ? event.error.message : '';
+            });
+        } else {
+            // Stripe.js was blocked/unavailable — show a clear banner so nobody silently loses their cart.
+            var stripeBanner = document.createElement('div');
+            stripeBanner.style.cssText = 'background:#fff3cd;color:#856404;padding:12px 20px;font-size:14px;line-height:1.4;border-bottom:1px solid #ffeeba;text-align:center;';
+            stripeBanner.textContent = '⚠️ Secure card payment is unavailable right now (Stripe is being blocked by your browser or network). Your items are still in your cart — call (888) 881-6834 to complete your order.';
+            document.body.insertBefore(stripeBanner, document.body.firstChild);
+        }
 
         // API Base URL - Stripe Payment API (use same domain to avoid CORS)
         const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:4242' : 'https://psdepot.com';
@@ -656,6 +675,12 @@
 
             const btn = document.getElementById('submit-btn');
             const spinner = document.getElementById('spinner');
+
+            if (!stripe || !cardElement) {
+                document.getElementById('card-errors').textContent = 'Payment is temporarily unavailable. Please call (888) 881-6834 to complete your order.';
+                return;
+            }
+
             btn.disabled = true;
             spinner.style.display = 'block';
 
@@ -675,7 +700,29 @@
                             name: item.name,
                             quantity: item.quantity,
                             price: Math.round(item.price * 100)  // cents
-                        }))
+                        })),
+                        name: document.getElementById('fullName').value,
+                        email: document.getElementById('email').value,
+                        phone: document.getElementById('phone').value,
+                        company: document.getElementById('company').value || '',
+                        shipping_address: {
+                            name: document.getElementById('fullName').value,
+                            line1: document.getElementById('address').value,
+                            line2: document.getElementById('company').value || '',
+                            city: document.getElementById('city').value,
+                            state: document.getElementById('state').value,
+                            zip: document.getElementById('zip').value,
+                            country: 'US'
+                        },
+                        billing_address: {
+                            name: document.getElementById('fullName').value,
+                            line1: document.getElementById('address').value,
+                            line2: document.getElementById('company').value || '',
+                            city: document.getElementById('city').value,
+                            state: document.getElementById('state').value,
+                            zip: document.getElementById('zip').value,
+                            country: 'US'
+                        }
                     })
                 });
 
