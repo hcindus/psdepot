@@ -831,6 +831,30 @@
 
         // Initial render
         renderCart();
-    </script>
+    
+// Phone reverse-lookup: auto-fill name/address from the DepotChaos DB
+(function(){
+  const p = document.getElementById('phone');
+  if (!p) return;
+  p.addEventListener('blur', async () => {
+    const phone = p.value.trim();
+    if (!phone || phone.replace(/\D/g,'').length < 10) return;
+    try {
+      const r = await fetch('/api/lookup?phone=' + encodeURIComponent(phone));
+      const d = await r.json();
+      if (!d || !d.found) return;
+      const set = (id, v) => { const el = document.getElementById(id); if (el && !el.value && v) el.value = v; };
+      set('fullName', d.name);
+      set('email', d.email);
+      set('company', d.business);
+      set('address', d.address);
+      set('city', d.city);
+      set('state', d.state);
+      set('zip', d.zip);
+    } catch(e) { /* lookup unavailable */ }
+  });
+})();
+
+</script>
 </body>
 </html>
