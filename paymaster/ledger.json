@@ -148,7 +148,7 @@
       "GQL": 1000
     },
     "mylonen": {
-      "QL": 100100,
+      "QL": 100200,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -183,7 +183,7 @@
       "GQL": 1000
     },
     "mylzeron": {
-      "QL": 100100,
+      "QL": 100200,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -470,6 +470,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "the-great-cryptonio",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 12:22:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 12:36:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
