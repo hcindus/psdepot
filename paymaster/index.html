@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSD PayMaster — Quiqlong Economy</title>
+<style>
+  :root{--bg:#0a0f1e;--card:#111827;--ql:#22c55e;--sql:#c0c4cc;--gql:#f59e0b;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:#e5e7eb;font-family:Inter,system-ui,sans-serif;padding:24px}
+  h1{font-size:24px;font-weight:800;text-align:center}
+  .sub{text-align:center;color:#94a3b8;font-size:13px;margin-bottom:20px}
+  .circ{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+  .c{background:var(--card);padding:12px 20px;border-radius:10px;text-align:center}
+  .c b{font-size:20px;display:block}
+  .c .lbl{font-size:11px;color:#94a3b8}
+  table{width:100%;max-width:900px;margin:0 auto;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
+  th,td{padding:8px 12px;text-align:right;font-size:13px}
+  th{background:#1a2332;color:#94a3b8;text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  tr:nth-child(even){background:#0e1420}
+  .ql{color:var(--ql)} .sql{color:var(--sql)} .gql{color:var(--gql)}
+  .log{max-width:900px;margin:24px auto 0;background:var(--card);border-radius:10px;padding:14px;font-size:12px}
+  .log div{padding:4px 0;border-bottom:1px solid #1a2332;font-family:monospace}
+  footer{text-align:center;color:#475569;font-size:11px;margin-top:24px}
+</style>
+</head>
+<body>
+<h1>💰 PSD PayMaster</h1>
+<div class="sub">Quiqlong economy — agent credit ledger · auto-refresh 10s</div>
+<div class="circ" id="circ"></div>
+<table><thead><tr><th>Agent</th><th>QL</th><th>SQL</th><th>GQL</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="log" id="log">Loading…</div>
+<footer>Performance Supply Depot · loopback · token-gated API</footer>
+<script>
+const TOK = localStorage.getItem('pm_token') || '';
+async function load(){
+  try{
+    const h = {'X-Auth-Token': TOK};
+    const [b, l] = await Promise.all([
+      fetch('/api/balance',{headers:h}).then(r=>r.json()),
+      fetch('/api/log?n=12',{headers:h}).then(r=>r.json())
+    ]);
+    document.getElementById('circ').innerHTML = [
+      ['QL', b.circulation.QL, 'ql'],['SQL', b.circulation.SQL, 'sql'],['GQL', b.circulation.GQL, 'gql']
+    ].map(([n,v,c])=>`<div class="c"><b class="${c}">${v.toLocaleString()}</b><span class="lbl">${n}</span></div>`).join('');
+    const rows = Object.entries(b.accounts)
+      .sort((a,b)=>b[1].QL-a[1].QL)
+      .map(([agent,a])=>`<tr><td>${agent}</td><td class="ql">${a.QL.toLocaleString()}</td><td class="sql">${a.SQL.toLocaleString()}</td><td class="gql">${a.GQL.toLocaleString()}</td></tr>`).join('');
+    document.getElementById('rows').innerHTML = rows;
+    document.getElementById('log').innerHTML = (l.log||[]).slice().reverse()
+      .map(t=>`<div>${t.ts} · ${t.kind} · ${t.src}→${t.dst} · ${t.amount} ${t.tier}</div>`).join('') || '<div>no transactions yet</div>';
+  }catch(e){
+    document.getElementById('log').innerHTML = '<div style="color:#ef4444">API needs auth token (set localStorage.pm_token)</div>';
+  }
+}
+load(); setInterval(load, 10000);
+</script>
+</body>
+</html>

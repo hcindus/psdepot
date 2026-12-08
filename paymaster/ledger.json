@@ -1,0 +1,343 @@
+{
+  "currency": "QL",
+  "genesis": "2026-12-07T21:14:00Z",
+  "accounts": {
+    "alpha-9": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "blender-expert": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "boxtron": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "bugcatcher": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "c3po": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "chelios": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "clerk": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "clippy-42": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "closester": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "concierge": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "cryptonio": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "dusty": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "executive": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "feelix": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "fiber": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "greet": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "harper": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "hume": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "jane": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "jordan": {
+      "QL": 100300,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "judy": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "ledger": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "ledger-9": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "miles": {
+      "QL": 103800,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "milkman": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mill": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mortimer": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylfives": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylfours": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylonen": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylsixes": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylsixs": {
+      "QL": 101200,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylthrees": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylthreess": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "myltwon": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylzeon": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "mylzeron": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "patricia": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "personal": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "pipeline": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "pixel": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "pulp": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "qora": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "r2-c4": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "r2-d2": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "r2d2": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "redactor": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "scribble": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "sentinel": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "sfx": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "spindle": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "stacktrace": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "taptap": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "the-great-cryptonio": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "unity-expert": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "unreal-expert": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "velum": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    },
+    "velvet": {
+      "QL": 100000,
+      "SQL": 10000,
+      "GQL": 1000
+    }
+  },
+  "log": [
+    {
+      "ts": "2026-12-07 21:15:31",
+      "kind": "grant",
+      "src": "paymaster",
+      "dst": "miles",
+      "amount": 5000,
+      "tier": "QL",
+      "note": "genesis bonus"
+    },
+    {
+      "ts": "2026-12-07 21:15:31",
+      "kind": "settle",
+      "src": "miles",
+      "dst": "mylsixs",
+      "amount": 1200,
+      "tier": "QL",
+      "note": "mail route work"
+    },
+    {
+      "ts": "2026-12-07 21:23:07",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-07 21:23:22",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-07 21:25:08",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    }
+  ]
+}

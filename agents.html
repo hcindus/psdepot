@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Board — Live</title>
+<style>
+  :root{--bg:#0a0f1e;--card:#111827;--green:#22c55e;--amber:#f59e0b;--red:#ef4444;--ql:#4ade80;--border:#1a2332;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:#e5e7eb;font-family:Inter,system-ui,sans-serif;padding:20px}
+  h1{font-size:24px;font-weight:800;text-align:center}
+  .sub{text-align:center;color:#94a3b8;font-size:13px;margin-bottom:16px}
+  .summary{display:flex;gap:14px;justify-content:center;margin-bottom:18px;flex-wrap:wrap}
+  .stat{background:var(--card);padding:8px 14px;border-radius:10px;font-size:13px}
+  .stat b{font-size:18px}
+  .layout{display:flex;gap:14px;align-items:flex-start;max-width:1500px;margin:0 auto}
+  .side{width:270px;flex-shrink:0;background:var(--card);border-radius:12px;padding:12px;max-height:78vh;overflow-y:auto}
+  .side h2{font-size:13px;font-weight:700;color:#94a3b8;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px}
+  .center{flex:1;min-width:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
+  .agent{background:var(--card);border-radius:12px;padding:11px;display:flex;flex-direction:column;gap:5px}
+  .agent.online{border:1px solid #1e3a2a}
+  .head{display:flex;align-items:center;gap:7px}
+  .light{width:11px;height:11px;border-radius:50%;flex-shrink:0}
+  .light{width:11px;height:11px;border-radius:50%;flex-shrink:0;transition:background .3s}
+  .light.active{background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 2.2s ease-in-out infinite}
+  .light.offline{background:#374151}
+  .light.dormant{background:var(--red);box-shadow:0 0 8px var(--red);animation:blink .55s infinite}
+  .light.working{background:var(--amber);box-shadow:0 0 10px var(--amber);animation:blink .4s infinite}
+  @keyframes blink{50%{opacity:.25}}
+  @keyframes pulse{0%,100%{box-shadow:0 0 6px var(--green)}50%{box-shadow:0 0 18px var(--green);transform:scale(1.25)}}
+  .name{font-size:12px;font-weight:700}
+  .bal{font-size:16px;font-weight:800;color:var(--ql)}
+  .bal span{font-size:9px;color:#94a3b8;font-weight:600}
+  .task{font-size:10.5px;color:#94a3b8;line-height:1.25;min-height:24px;overflow:hidden}
+  .task b{color:#cbd5e1}
+  .act{font-size:9.5px;color:#64748b;font-family:monospace}
+  .ev{font-size:11px;padding:6px 0;border-bottom:1px solid var(--border);font-family:monospace;line-height:1.4}
+  .ev:last-child{border-bottom:none}
+  .ev .ts{color:#475569}
+  .ev .amt{color:var(--ql);font-weight:700}
+  .ev .po{color:#60a5fa}
+  .kind-settle{color:var(--ql)} .kind-grant{color:#60a5fa} .kind-reserve{color:var(--amber)}
+  footer{text-align:center;color:#475569;font-size:11px;margin-top:22px}
+  @media(max-width:900px){.layout{flex-direction:column}.side{width:100%;max-height:none}}
+</style>
+</head>
+<body>
+<h1>🤖 Agent Board</h1>
+<div class="sub">Live — status · task · QL balance · business activity</div>
+<div class="summary">
+  <div class="stat">Online <b id="online">—</b></div>
+  <div class="stat">Dormant <b id="dormant">—</b></div>
+  <div class="stat">Offline <b id="offline">—</b></div>
+  <div class="stat">Total <b id="total">—</b></div>
+</div>
+<div class="layout">
+  <div class="side"><h2>💰 PayMaster Activity</h2><div id="pm"></div></div>
+  <div class="center"><div class="grid" id="grid">Loading…</div></div>
+  <div class="side"><h2>📦 PSD Log Events</h2><div id="psd"></div></div>
+</div>
+<footer>Performance Supply Depot · auto-refresh 5s</footer>
+
+<script>
+async function load(){
+  try{
+    const r = await fetch('/api/agent-status');
+    const d = await r.json();
+    document.getElementById('online').textContent = d.online;
+    document.getElementById('dormant').textContent = d.dormant;
+    document.getElementById('offline').textContent = d.offline;
+    document.getElementById('total').textContent = d.total;
+
+    // PayMaster activity (left)
+    const pm = document.getElementById('pm');
+    pm.innerHTML = (d.paymaster_activity||[]).map(t=>
+      `<div class="ev"><span class="ts">${(t.ts||'').slice(11,16)}</span> <span class="kind-${t.kind}">${t.kind}</span> ${t.src||'—'}→${t.dst||'—'} <span class="amt">${t.amount} ${t.tier}</span></div>`
+    ).join('') || '<div class="ev">no activity yet</div>';
+
+    // PSD log events (right)
+    const psd = document.getElementById('psd');
+    psd.innerHTML = (d.psd_events||[]).map(e=>
+      `<div class="ev"><span class="ts">${(e.ts||'').slice(11,16)}</span> <span class="type-${e.type}">${e.text}</span></div>`
+    ).join('') || '<div class="ev">no events yet</div>';
+
+    // Agent grid (center)
+    const g = document.getElementById('grid'); g.innerHTML='';
+    const sorted = d.agents.slice().sort((a,b)=>(b.balance.QL||0)-(a.balance.QL||0));
+    for(const a of sorted){
+      const cls = ['active','working','offline','dormant'].includes(a.state) ? a.state : 'offline';
+      const bal = a.balance.QL!=null ? a.balance.QL.toLocaleString() : '0';
+      const task = a.state==='dormant'
+        ? `⚠ ${a.dormant_reason || 'dormant'}`
+        : (a.current_task ? `<b>▸</b> ${a.current_task}` : (a.state==='working' ? '…' : '— at post'));
+      const act = a.last_deliverable || (a.activity && a.activity.kind ? `${a.activity.kind} ${a.activity.amount} ${a.activity.tier}` : '');
+      const jobs = a.jobs_done ? ` · ${a.jobs_done} jobs` : '';
+      const el = document.createElement('div');
+      el.className = 'agent' + (a.state!=='offline'?' online':'');
+      el.innerHTML = `<div class="head"><span class="light ${cls}"></span><span class="name">${a.name}</span></div>
+        <div class="bal">${bal}<span> QL</span></div>
+        <div class="task">${task}</div>
+        <div class="act">${act}${jobs}</div>`;
+      g.appendChild(el);
+    }
+  }catch(e){
+    document.getElementById('grid').innerHTML='<div style="color:#ef4444">API unavailable</div>';
+  }
+}
+load(); setInterval(load, 5000);
+</script>
+</body>
+</html>
