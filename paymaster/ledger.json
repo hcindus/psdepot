@@ -158,7 +158,7 @@
       "GQL": 1000
     },
     "mylsixs": {
-      "QL": 101300,
+      "QL": 101400,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -208,7 +208,7 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 100100,
+      "QL": 100200,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -533,6 +533,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "the-great-cryptonio",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 13:22:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 13:27:42",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylsixs",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
