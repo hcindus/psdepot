@@ -188,7 +188,7 @@
       "GQL": 1000
     },
     "patricia": {
-      "QL": 100100,
+      "QL": 100200,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -551,6 +551,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "mylsixs",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 14:14:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "patricia",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
