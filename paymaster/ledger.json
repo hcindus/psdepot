@@ -268,7 +268,7 @@
       "GQL": 1000
     },
     "the-great-cryptonio": {
-      "QL": 100200,
+      "QL": 100300,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -587,6 +587,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "qora",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 15:34:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
