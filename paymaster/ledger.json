@@ -148,7 +148,7 @@
       "GQL": 1000
     },
     "mylonen": {
-      "QL": 100300,
+      "QL": 100400,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -158,7 +158,7 @@
       "GQL": 1000
     },
     "mylsixs": {
-      "QL": 101400,
+      "QL": 101500,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -632,6 +632,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 16:53:24",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylsixs",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 17:10:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
