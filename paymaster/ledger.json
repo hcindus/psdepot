@@ -173,7 +173,7 @@
       "GQL": 1000
     },
     "myltwon": {
-      "QL": 100200,
+      "QL": 100300,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -605,6 +605,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "mylfives",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-08 16:08:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "myltwon",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
