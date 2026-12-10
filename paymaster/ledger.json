@@ -208,12 +208,12 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 102000,
+      "QL": 102100,
       "SQL": 10000,
       "GQL": 1000
     },
     "qora": {
-      "QL": 102500,
+      "QL": 102600,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -268,7 +268,7 @@
       "GQL": 1000
     },
     "the-great-cryptonio": {
-      "QL": 102500,
+      "QL": 102600,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -2414,6 +2414,33 @@
       "kind": "settle",
       "src": "work",
       "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-10 22:22:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-10 22:24:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-10 22:46:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
