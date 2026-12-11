@@ -138,7 +138,7 @@
       "GQL": 1000
     },
     "mylfives": {
-      "QL": 102300,
+      "QL": 102400,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -148,7 +148,7 @@
       "GQL": 1000
     },
     "mylonen": {
-      "QL": 102900,
+      "QL": 103000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -158,7 +158,7 @@
       "GQL": 1000
     },
     "mylsixs": {
-      "QL": 103200,
+      "QL": 103300,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -173,7 +173,7 @@
       "GQL": 1000
     },
     "myltwon": {
-      "QL": 102300,
+      "QL": 102400,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -183,7 +183,7 @@
       "GQL": 1000
     },
     "mylzeron": {
-      "QL": 102900,
+      "QL": 103000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -208,12 +208,12 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 102300,
+      "QL": 102400,
       "SQL": 10000,
       "GQL": 1000
     },
     "qora": {
-      "QL": 102900,
+      "QL": 103000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -2666,6 +2666,69 @@
       "kind": "settle",
       "src": "work",
       "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 06:36:13",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylsixs",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 06:54:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylfives",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 07:08:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "myltwon",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 07:22:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 07:34:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 07:48:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 08:00:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
