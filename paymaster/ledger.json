@@ -208,12 +208,12 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 102400,
+      "QL": 102500,
       "SQL": 10000,
       "GQL": 1000
     },
     "qora": {
-      "QL": 103000,
+      "QL": 103100,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -233,12 +233,12 @@
       "GQL": 1000
     },
     "redactor": {
-      "QL": 100300,
+      "QL": 100400,
       "SQL": 10000,
       "GQL": 1000
     },
     "scribble": {
-      "QL": 100300,
+      "QL": 100400,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -263,12 +263,12 @@
       "GQL": 1000
     },
     "taptap": {
-      "QL": 100300,
+      "QL": 100400,
       "SQL": 10000,
       "GQL": 1000
     },
     "the-great-cryptonio": {
-      "QL": 103000,
+      "QL": 103100,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -2819,6 +2819,60 @@
       "kind": "settle",
       "src": "work",
       "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 10:22:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 10:24:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 10:32:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "redactor",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 10:34:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "scribble",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 10:44:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "taptap",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-11 10:46:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
