@@ -208,7 +208,7 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 103800,
+      "QL": 103900,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -4205,6 +4205,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "myltwon",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-13 04:22:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
