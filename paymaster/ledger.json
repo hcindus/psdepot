@@ -98,7 +98,7 @@
       "GQL": 1000
     },
     "jordan": {
-      "QL": 105000,
+      "QL": 105200,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -138,7 +138,7 @@
       "GQL": 1000
     },
     "mylfives": {
-      "QL": 105400,
+      "QL": 105600,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -148,7 +148,7 @@
       "GQL": 1000
     },
     "mylonen": {
-      "QL": 106700,
+      "QL": 107000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -158,7 +158,7 @@
       "GQL": 1000
     },
     "mylsixs": {
-      "QL": 105900,
+      "QL": 106100,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -173,7 +173,7 @@
       "GQL": 1000
     },
     "myltwon": {
-      "QL": 105400,
+      "QL": 105600,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -183,12 +183,12 @@
       "GQL": 1000
     },
     "mylzeron": {
-      "QL": 106700,
+      "QL": 107000,
       "SQL": 10000,
       "GQL": 1000
     },
     "patricia": {
-      "QL": 104100,
+      "QL": 104200,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -208,12 +208,12 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 105400,
+      "QL": 105600,
       "SQL": 10000,
       "GQL": 1000
     },
     "qora": {
-      "QL": 106700,
+      "QL": 107000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -268,7 +268,7 @@
       "GQL": 1000
     },
     "the-great-cryptonio": {
-      "QL": 106700,
+      "QL": 106900,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,204 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-09 10:32:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "redactor",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 10:34:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "scribble",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 10:44:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "taptap",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 10:46:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "the-great-cryptonio",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 12:22:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylonen",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 12:36:01",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylzeron",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 12:48:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "qora",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 12:54:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylfives",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 13:03:42",
-      "kind": "settle",
-      "src": "work",
-      "dst": "jordan",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 13:08:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "myltwon",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 13:10:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "the-great-cryptonio",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 13:22:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "pulp",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 13:27:42",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylsixs",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 14:14:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "patricia",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 14:46:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylonen",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 15:00:02",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylzeron",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 15:12:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "qora",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 15:34:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "the-great-cryptonio",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 15:54:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylfives",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 16:08:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "myltwon",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 16:22:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "pulp",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-09 16:29:24",
-      "kind": "settle",
-      "src": "work",
-      "dst": "jordan",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-09 16:53:24",
       "kind": "settle",
@@ -4790,6 +4592,204 @@
       "kind": "settle",
       "src": "work",
       "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 02:46:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 02:46:30",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 03:00:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 03:10:30",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylsixs",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 03:12:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 03:34:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 03:54:03",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylfives",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 04:08:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "myltwon",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 04:22:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 05:10:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 05:24:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 05:36:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 05:58:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 06:12:12",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 06:14:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 06:36:12",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylsixs",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 06:54:03",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylfives",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 07:08:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "myltwon",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 07:22:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 07:34:05",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 07:48:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-15 08:00:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
