@@ -148,7 +148,7 @@
       "GQL": 1000
     },
     "mylonen": {
-      "QL": 107800,
+      "QL": 107900,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,15 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-10 13:08:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "myltwon",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-10 13:10:00",
       "kind": "settle",
@@ -4790,6 +4781,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-16 05:10:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
