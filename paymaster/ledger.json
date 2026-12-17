@@ -68,7 +68,7 @@
       "GQL": 1000
     },
     "feelix": {
-      "QL": 100900,
+      "QL": 101000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -98,7 +98,7 @@
       "GQL": 1000
     },
     "jordan": {
-      "QL": 106600,
+      "QL": 106700,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,24 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-11 17:24:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylzeron",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-11 17:36:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "qora",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-11 17:58:00",
       "kind": "settle",
@@ -4790,6 +4772,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "bugcatcher",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-17 09:26:03",
+      "kind": "settle",
+      "src": "work",
+      "dst": "feelix",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-17 09:38:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
