@@ -138,7 +138,7 @@
       "GQL": 1000
     },
     "mylfives": {
-      "QL": 107500,
+      "QL": 107600,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -173,7 +173,7 @@
       "GQL": 1000
     },
     "myltwon": {
-      "QL": 107500,
+      "QL": 107600,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,24 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-12 04:08:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "myltwon",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-12 04:22:01",
-      "kind": "settle",
-      "src": "work",
-      "dst": "pulp",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-12 05:10:02",
       "kind": "settle",
@@ -4790,6 +4772,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-17 18:54:01",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylfives",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-17 19:08:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "myltwon",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
