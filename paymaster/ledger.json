@@ -98,7 +98,7 @@
       "GQL": 1000
     },
     "jordan": {
-      "QL": 109800,
+      "QL": 109900,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -158,7 +158,7 @@
       "GQL": 1000
     },
     "mylsixs": {
-      "QL": 110700,
+      "QL": 110800,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,24 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-16 09:26:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "feelix",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-16 09:38:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "jordan",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-16 09:54:00",
       "kind": "settle",
@@ -4790,6 +4772,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "the-great-cryptonio",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-21 23:20:48",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-21 23:44:48",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylsixs",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
