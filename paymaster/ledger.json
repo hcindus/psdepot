@@ -208,7 +208,7 @@
       "GQL": 1000
     },
     "pulp": {
-      "QL": 111800,
+      "QL": 111900,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,15 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-17 13:03:42",
-      "kind": "settle",
-      "src": "work",
-      "dst": "jordan",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-17 13:08:00",
       "kind": "settle",
@@ -4790,6 +4781,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "myltwon",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-23 04:22:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "pulp",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
