@@ -98,7 +98,7 @@
       "GQL": 1000
     },
     "jordan": {
-      "QL": 112000,
+      "QL": 112100,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -148,7 +148,7 @@
       "GQL": 1000
     },
     "mylonen": {
-      "QL": 116700,
+      "QL": 116800,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -183,7 +183,7 @@
       "GQL": 1000
     },
     "mylzeron": {
-      "QL": 116700,
+      "QL": 116800,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,33 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-19 10:32:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "redactor",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-19 10:34:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "scribble",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-19 10:44:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "taptap",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-19 10:46:00",
       "kind": "settle",
@@ -4790,6 +4763,33 @@
       "kind": "settle",
       "src": "work",
       "dst": "patricia",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-25 02:46:04",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-25 02:46:31",
+      "kind": "settle",
+      "src": "work",
+      "dst": "jordan",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-25 03:00:03",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
