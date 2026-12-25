@@ -263,12 +263,12 @@
       "GQL": 1000
     },
     "taptap": {
-      "QL": 101700,
+      "QL": 101800,
       "SQL": 10000,
       "GQL": 1000
     },
     "the-great-cryptonio": {
-      "QL": 117000,
+      "QL": 117100,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,24 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-19 20:22:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "the-great-cryptonio",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-19 21:54:02",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylfives",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-19 21:58:02",
       "kind": "settle",
@@ -4790,6 +4772,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "scribble",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-25 10:44:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "taptap",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-25 10:46:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
