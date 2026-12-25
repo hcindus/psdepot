@@ -188,7 +188,7 @@
       "GQL": 1000
     },
     "patricia": {
-      "QL": 110000,
+      "QL": 110100,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,15 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-19 10:24:00",
-      "kind": "settle",
-      "src": "work",
-      "dst": "qora",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-19 10:32:00",
       "kind": "settle",
@@ -4790,6 +4781,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "pulp",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-25 02:14:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "patricia",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
