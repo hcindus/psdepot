@@ -268,7 +268,7 @@
       "GQL": 1000
     },
     "the-great-cryptonio": {
-      "QL": 117900,
+      "QL": 118000,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,15 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-20 16:53:24",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylsixs",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-20 17:10:01",
       "kind": "settle",
@@ -4790,6 +4781,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "qora",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-26 08:22:02",
+      "kind": "settle",
+      "src": "work",
+      "dst": "the-great-cryptonio",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
