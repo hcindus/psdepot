@@ -18,7 +18,7 @@
       "GQL": 1000
     },
     "bugcatcher": {
-      "QL": 101800,
+      "QL": 101900,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,15 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-20 17:10:01",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylonen",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-20 17:24:00",
       "kind": "settle",
@@ -4790,6 +4781,15 @@
       "kind": "settle",
       "src": "work",
       "dst": "the-great-cryptonio",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-26 09:06:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "bugcatcher",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
