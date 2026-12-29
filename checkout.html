@@ -509,6 +509,7 @@
                         <span>Total</span>
                         <span id="total">$0.00</span>
                     </div>
+                    <button type="button" onclick="clearCart()" style="margin-top:14px;width:100%;padding:10px;background:#2d3748;color:#fff;border:none;border-radius:8px;font-weight:600;cursor:pointer;">🗑️ Empty Cart</button>
                 </div>
 
                 <div class="empty-cart" id="empty-cart">
@@ -552,6 +553,11 @@
             let cart = getCart();
             cart = cart.filter(i => i.sku !== sku);
             saveCart(cart);
+            renderCart();
+        }
+
+        function clearCart() {
+            saveCart([]);
             renderCart();
         }
 
