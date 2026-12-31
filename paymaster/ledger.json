@@ -183,7 +183,7 @@
       "GQL": 1000
     },
     "mylzeron": {
-      "QL": 123200,
+      "QL": 123300,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -213,7 +213,7 @@
       "GQL": 1000
     },
     "qora": {
-      "QL": 123200,
+      "QL": 123300,
       "SQL": 10000,
       "GQL": 1000
     },
@@ -294,24 +294,6 @@
     }
   },
   "log": [
-    {
-      "ts": "2026-12-26 00:48:03",
-      "kind": "settle",
-      "src": "work",
-      "dst": "qora",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
-    {
-      "ts": "2026-12-26 00:54:03",
-      "kind": "settle",
-      "src": "work",
-      "dst": "mylfives",
-      "amount": 100,
-      "tier": "QL",
-      "note": "task pay"
-    },
     {
       "ts": "2026-12-26 01:08:01",
       "kind": "settle",
@@ -4790,6 +4772,24 @@
       "kind": "settle",
       "src": "work",
       "dst": "mylonen",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-31 15:00:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "mylzeron",
+      "amount": 100,
+      "tier": "QL",
+      "note": "task pay"
+    },
+    {
+      "ts": "2026-12-31 15:12:00",
+      "kind": "settle",
+      "src": "work",
+      "dst": "qora",
       "amount": 100,
       "tier": "QL",
       "note": "task pay"
